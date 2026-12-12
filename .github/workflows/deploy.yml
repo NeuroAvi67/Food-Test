@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: ["main"]
+    branches: ["main", "master"]
   workflow_dispatch:
 
 permissions:
@@ -27,17 +27,21 @@ jobs:
           node-version: "22"
 
       - name: Install dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
-      - name: Build site
+      - name: Typecheck and build site
         env:
           VITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
           VITE_GOOGLE_MAPS_API_KEY: ${{ secrets.VITE_GOOGLE_MAPS_API_KEY }}
-        run: npm run build
+        run: |
+          npm run lint
+          npm run build
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
