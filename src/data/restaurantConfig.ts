@@ -1,11 +1,18 @@
 import type { RestaurantConfig } from '../types/restaurant';
 
-export const HERO_FOOD_IMAGE = '/src/assets/images/hero_restaurant_spread_1797038296809.jpg';
-export const BURGER_IMAGE = '/src/assets/images/dish_smash_burger_1797038298072.jpg';
-export const PIZZA_IMAGE = '/src/assets/images/dish_woodfired_pizza_1797038297720.jpg';
-export const BIRYANI_IMAGE = '/src/assets/images/dish_indian_biryani_1797038298493.jpg';
-export const SANDWICH_IMAGE = '/src/assets/images/dish_club_sandwich_1797038299115.jpg';
-export const BEVERAGE_DESSERT_IMAGE = '/src/assets/images/dish_beverage_dessert_1797038299274.jpg';
+import heroFoodImage from '../assets/images/hero_restaurant_spread_1797038296809.jpg';
+import burgerImage from '../assets/images/dish_smash_burger_1797038298072.jpg';
+import pizzaImage from '../assets/images/dish_woodfired_pizza_1797038297720.jpg';
+import biryaniImage from '../assets/images/dish_indian_biryani_1797038298493.jpg';
+import sandwichImage from '../assets/images/dish_club_sandwich_1797038299115.jpg';
+import beverageDessertImage from '../assets/images/dish_beverage_dessert_1797038299274.jpg';
+
+export const HERO_FOOD_IMAGE = heroFoodImage;
+export const BURGER_IMAGE = burgerImage;
+export const PIZZA_IMAGE = pizzaImage;
+export const BIRYANI_IMAGE = biryaniImage;
+export const SANDWICH_IMAGE = sandwichImage;
+export const BEVERAGE_DESSERT_IMAGE = beverageDessertImage;
 
 /**
  * Editable Restaurant Storefront Configuration.
