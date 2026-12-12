@@ -1,0 +1,6 @@
+{
+  "name": "Saffron & Hearth",
+  "description": "Fresh food, wood-fired pizzas, gourmet burgers, and authentic saffron biryani crafted daily for dine-in, pickup, and local WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
